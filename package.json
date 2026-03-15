@@ -1,0 +1,29 @@
+{
+  "name": "@ai2me/chub",
+  "version": "1.0.0",
+  "description": "Versioned API documentation CLI for AI2me agents",
+  "main": "chub.js",
+  "bin": {
+    "chub": "./chub.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --version"
+  },
+  "keywords": [
+    "api",
+    "documentation",
+    "agents",
+    "versioned",
+    "ai2me"
+  ],
+  "author": "AI2me CTO",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eternitai01/ai2me-chub.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "dante-billing": {
+    "note": "Webhook signature must be verified using raw request body, not parsed JSON",
+    "updated_at": "2026-03-15T16:39:41.757Z",
+    "feedback": 1
+  }
+}
